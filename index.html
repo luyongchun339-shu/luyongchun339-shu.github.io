@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yongchun Lu</title>
+<meta name="description" content="Yongchun Lu, Department of Mathematics, Shanghai University. Extremal and spectral graph theory.">
+<style>
+:root{color-scheme:light dark;--bg:#fbfcfb;--fg:#1c2724;--mut:#5a6964;--line:#d7dfdb;--link:#0b6353;--a:#0b6353;--b:#c4682b;--c:#54719f}
+@media(prefers-color-scheme:dark){:root{--bg:#141a18;--fg:#e4eae7;--mut:#9aaaa4;--line:#2e3a36;--link:#72cbb7;--a:#72cbb7;--b:#e79a63;--c:#96b1dc}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:1rem}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 "Iowan Old Style","Palatino Linotype",Palatino,"Noto Serif",Georgia,serif}
+.wrap{max-width:780px;margin:auto;padding:0 22px}
+a{color:var(--link);text-underline-offset:3px;text-decoration-thickness:1px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:4px 22px;padding:18px 0;border-bottom:1px solid var(--line)}
+nav a{text-decoration:none;padding:4px 0}nav a:hover{text-decoration:underline}
+header{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:44px 0 20px}
+h1{font-size:clamp(2.2rem,7vw,3.1rem);line-height:1.1;margin:0 0 14px;font-weight:600}
+header p{margin:0 0 4px}header svg{width:190px;flex:none}
+svg line{stroke:var(--mut);stroke-opacity:.38;stroke-width:.8}
+h2{font-size:1.45rem;margin:44px 0 12px;font-weight:600}
+h3{font-size:1.06rem;line-height:1.4;margin:0;font-weight:600}
+h3 a{color:inherit;text-decoration:none}h3 a:hover{color:var(--link);text-decoration:underline}
+ul{list-style:none;margin:0;padding:0}
+li{padding:15px 0;border-top:1px solid var(--line)}li p{margin:2px 0}.y,footer{color:var(--mut)}
+.links a{display:inline-block;margin-right:20px}
+footer{margin-top:52px;border-top:1px solid var(--line);padding:18px 0 36px;font-size:.92rem}
+@media(max-width:600px){header{flex-direction:column-reverse;align-items:flex-start;padding-top:28px;gap:20px}header svg{width:130px}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Sections"><a href="#research">Research</a><a href="#publications">Publications</a><a href="#preprints">Preprints</a><a href="#contact">Contact</a></nav>
+  <header>
+    <div>
+      <h1>Yongchun Lu</h1>
+      <p>Department of Mathematics, Shanghai University, Shanghai, China</p>
+      <p>Alfréd Rényi Institute of Mathematics, Budapest, Hungary</p>
+      <p><a href="mailto:luyongchun@shu.edu.cn">luyongchun@shu.edu.cn</a></p>
+    </div>
+    <svg viewBox="0 0 200 200" role="img" aria-label="The Turán graph with nine vertices and three parts"><line x1="100.0" y1="16.0" x2="172.7" y2="142.0"/><line x1="100.0" y1="16.0" x2="128.7" y2="178.9"/><line x1="100.0" y1="16.0" x2="71.3" y2="178.9"/><line x1="100.0" y1="16.0" x2="27.3" y2="142.0"/><line x1="100.0" y1="16.0" x2="17.3" y2="85.4"/><line x1="100.0" y1="16.0" x2="46.0" y2="35.7"/><line x1="154.0" y1="35.7" x2="172.7" y2="142.0"/><line x1="154.0" y1="35.7" x2="128.7" y2="178.9"/><line x1="154.0" y1="35.7" x2="71.3" y2="178.9"/><line x1="154.0" y1="35.7" x2="27.3" y2="142.0"/><line x1="154.0" y1="35.7" x2="17.3" y2="85.4"/><line x1="154.0" y1="35.7" x2="46.0" y2="35.7"/><line x1="182.7" y1="85.4" x2="172.7" y2="142.0"/><line x1="182.7" y1="85.4" x2="128.7" y2="178.9"/><line x1="182.7" y1="85.4" x2="71.3" y2="178.9"/><line x1="182.7" y1="85.4" x2="27.3" y2="142.0"/><line x1="182.7" y1="85.4" x2="17.3" y2="85.4"/><line x1="182.7" y1="85.4" x2="46.0" y2="35.7"/><line x1="172.7" y1="142.0" x2="27.3" y2="142.0"/><line x1="172.7" y1="142.0" x2="17.3" y2="85.4"/><line x1="172.7" y1="142.0" x2="46.0" y2="35.7"/><line x1="128.7" y1="178.9" x2="27.3" y2="142.0"/><line x1="128.7" y1="178.9" x2="17.3" y2="85.4"/><line x1="128.7" y1="178.9" x2="46.0" y2="35.7"/><line x1="71.3" y1="178.9" x2="27.3" y2="142.0"/><line x1="71.3" y1="178.9" x2="17.3" y2="85.4"/><line x1="71.3" y1="178.9" x2="46.0" y2="35.7"/><circle cx="100.0" cy="16.0" r="6.5" fill="var(--a)"/><circle cx="154.0" cy="35.7" r="6.5" fill="var(--a)"/><circle cx="182.7" cy="85.4" r="6.5" fill="var(--a)"/><circle cx="172.7" cy="142.0" r="6.5" fill="var(--b)"/><circle cx="128.7" cy="178.9" r="6.5" fill="var(--b)"/><circle cx="71.3" cy="178.9" r="6.5" fill="var(--b)"/><circle cx="27.3" cy="142.0" r="6.5" fill="var(--c)"/><circle cx="17.3" cy="85.4" r="6.5" fill="var(--c)"/><circle cx="46.0" cy="35.7" r="6.5" fill="var(--c)"/></svg>
+  </header>
+  <main>
+    <section id="research">
+      <h2>Research</h2>
+      <p>I work in extremal combinatorics. My topics include Turán problems and their spectral versions, inducibility and stability, removal lemmas, hypergraph decompositions, and graph rigidity. Several of my papers come with proofs formalized in Lean 4.</p>
+    </section>
+    <section id="publications">
+      <h2>Publications</h2>
+      <ul>
+      <li>
+        <h3><a href="https://doi.org/10.37236/14952">The α-spectral Turán type problems for graphs</a></h3>
+        <p>Jiadong Wu, <b>Yongchun Lu</b>, Liying Kang</p>
+        <p><i>The Electronic Journal of Combinatorics 33(2) (2026), #P2.48</i></p>
+        <p class="links"><a href="https://doi.org/10.37236/14952">DOI</a></p>
+      </li>
+      </ul>
+    </section>
+    <section id="preprints">
+      <h2>Preprints and manuscripts</h2>
+      <ul>
+      <li>
+        <h3><a href="https://github.com/luyongchun339-shu/The-hypergraph-Oberwolfach-problem-and-the-wreath-conjecture-Lean-4-formalization">The hypergraph Oberwolfach problem and the wreath conjecture</a></h3>
+        <p>Liangdong Fan, <b>Yongchun Lu</b></p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://github.com/luyongchun339-shu/The-hypergraph-Oberwolfach-problem-and-the-wreath-conjecture-Lean-4-formalization">Lean 4 formalization</a></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/luyongchun339-shu/A-Polynomial-Removal-Lemma-for-Induced-Four-Cycles/blob/main/A_Polynomial_Removal_Lemma_for_Induced_Four_Cycles.pdf">A Polynomial Removal Lemma for Induced Four-Cycles</a></h3>
+        <p><b>Yongchun Lu</b>, Ao Fan, Junpeng Zhou</p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://github.com/luyongchun339-shu/A-Polynomial-Removal-Lemma-for-Induced-Four-Cycles/blob/main/A_Polynomial_Removal_Lemma_for_Induced_Four_Cycles.pdf">PDF</a><a href="https://github.com/luyongchun339-shu/A-Polynomial-Removal-Lemma-for-Induced-Four-Cycles">GitHub</a></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/luyongchun339-shu/Making-Every-Graph-Clustered/blob/main/MakingEveryGraphClustered.pdf">Making Every Graph Clustered</a></h3>
+        <p>Ao Fan, Liying Kang, <b>Yongchun Lu</b></p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://github.com/luyongchun339-shu/Making-Every-Graph-Clustered/blob/main/MakingEveryGraphClustered.pdf">PDF</a><a href="https://github.com/luyongchun339-shu/Making-Every-Graph-Clustered">Lean 4 formalization</a></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/luyongchun339-shu/perfect-stability-lean">Perfect Stability for the Inducibility of Complete Partite Graphs</a></h3>
+        <p>Ervin Győri, Liying Kang, <b>Yongchun Lu</b>, Xiaowen Zhang</p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://github.com/luyongchun339-shu/perfect-stability-lean">Lean 4 formalization</a><a href="https://github.com/luyongchun339-shu/perfect-stability-flag-algebra">Flag algebra certificate</a></p>
+      </li>
+      <li>
+        <h3><a href="https://github.com/luyongchun339-shu/CJT-rigidity-conjecture/blob/main/CJT-rigidity-paper.pdf">A proof of the Cruickshank–Jackson–Tanigawa conjecture on generic rigidity in dimension four</a></h3>
+        <p>Ao Fan, <b>Yongchun Lu</b></p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://github.com/luyongchun339-shu/CJT-rigidity-conjecture/blob/main/CJT-rigidity-paper.pdf">PDF</a><a href="https://github.com/luyongchun339-shu/CJT-rigidity-conjecture">GitHub</a></p>
+      </li>
+      <li>
+        <h3><a href="https://arxiv.org/abs/2607.07392">A Spectral Confirmation of the Erdős Matching Conjecture</a></h3>
+        <p>Liying Kang, <b>Yongchun Lu</b>, Xiying Yuan, Junpeng Zhou</p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://arxiv.org/abs/2607.07392">arXiv:2607.07392</a></p>
+      </li>
+      <li>
+        <h3><a href="https://arxiv.org/abs/2605.30821">The spectral inducibility of graphs</a></h3>
+        <p>Liying Kang, Xizhi Liu, <b>Yongchun Lu</b></p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://arxiv.org/abs/2605.30821">arXiv:2605.30821</a></p>
+      </li>
+      <li>
+        <h3><a href="https://arxiv.org/abs/2601.08595">The signless Laplacian spectral Turán problems for hypergraphs</a></h3>
+        <p><b>Yongchun Lu</b>, Jiadong Wu, Liying Kang</p>
+        <p class="y">2026</p>
+        <p class="links"><a href="https://arxiv.org/abs/2601.08595">arXiv:2601.08595</a></p>
+      </li>
+      <li>
+        <h3><a href="https://arxiv.org/abs/2503.07386">On generalized Turán problems with bounded matching number and circumference</a></h3>
+        <p><b>Yongchun Lu</b>, Liying Kang, Yisai Xue</p>
+        <p class="y">2025</p>
+        <p class="links"><a href="https://arxiv.org/abs/2503.07386">arXiv:2503.07386</a></p>
+      </li>
+      <li>
+        <h3><a href="https://arxiv.org/abs/2404.05942">Extremal problems for star forests and cliques</a></h3>
+        <p><b>Yongchun Lu</b>, Yichong Liu, Liying Kang</p>
+        <p class="y">2024</p>
+        <p class="links"><a href="https://arxiv.org/abs/2404.05942">arXiv:2404.05942</a></p>
+      </li>
+      </ul>
+    </section>
+    <section id="contact">
+      <h2>Contact</h2>
+      <p>Email: <a href="mailto:luyongchun@shu.edu.cn">luyongchun@shu.edu.cn</a><br>GitHub: <a href="https://github.com/luyongchun339-shu">luyongchun339-shu</a></p>
+    </section>
+  </main>
+  <footer>© 2026 Yongchun Lu. Updated December 2026.</footer>
+</div>
+</body>
+</html>
